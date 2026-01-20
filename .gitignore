@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Assignment documents
+.doc
+.docx
+.pdf
+
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

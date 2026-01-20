@@ -1,0 +1,10 @@
+
+# Core dependency
+requests>=2.31.0,<3
+
+# Optional development tools
+# pytest>=8.0.0
+# black>=24.0.0
+# ruff>=0.4.0
+
+
